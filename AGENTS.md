@@ -4,6 +4,8 @@ Planned GPS board for the OpenDrone line. There is no schematic, layout or
 chosen GNSS module: `hardware/board.*` is the empty template project. The open
 questions are in [README.md](README.md); do not describe the board as designed.
 
+Incutec team agents: read `~/Incutec/AGENTS.md` (or `$INCUTEC_WORKSPACE/AGENTS.md`) first.
+
 ## Repo
 
 | | |
