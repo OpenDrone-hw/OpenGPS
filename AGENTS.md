@@ -13,10 +13,6 @@ questions are in [README.md](README.md); do not describe the board as designed.
 | Board | `hardware/board.kicad_pcb`, 6 layers, 1.6 mm |
 | Design rules | `hardware/board.kicad_dru` |
 
-## Parts and datasheets
-
-- **Proven shared parts:** filter the `Boards` column of `hardware/KiCad-Library/PARTS-USED.md` for `OpenGPS` to get this repository's proven shared-part view.
-
 ## Environment
 
 ```sh
