@@ -3,7 +3,7 @@
 A GPS board for the OpenDrone line. It is planned: there is no schematic, no
 layout and no chosen GNSS module in this repository yet. The target is a small
 board that a flight controller can read for position and return-to-home, and
-that fits the OpenFrame 3" and 5" frames.
+that fits the OpenFrame 3F and 5F frames.
 
 [![Status](https://img.shields.io/endpoint?url=https://opendrone.be/api/status/OpenGPS.json)](https://github.com/OpenDrone-hw/.github/blob/main/CONTRIBUTING.md#the-life-of-a-project)
 
